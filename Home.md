@@ -2,15 +2,15 @@ Welcome to the Swinghelp wiki!
 
 Here's the code needed to use the library, there's a bit of extra stuff added to show some features.
 
-public class Main {
+    public class Main {
 
-	public static void main(String[] args) {
+	    public static void main(String[] args) {
 
-		Display td = new Display(1000, 1000);
-		td.run();
-	}
+		    Display td = new Display(1000, 1000);
+		    td.run();
+	    }
 
-}
+    }
 
 import java.awt.Graphics;
 import java.util.ArrayList;
