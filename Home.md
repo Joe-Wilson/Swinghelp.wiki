@@ -12,6 +12,8 @@ Here's the code needed to use the library, there's a bit of extra stuff added to
 
     }
 
+The display class:
+
     import java.awt.Graphics;
     import java.util.ArrayList;
     import java.util.ConcurrentModificationException;
