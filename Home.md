@@ -12,14 +12,14 @@ Here's the code needed to use the library, there's a bit of extra stuff added to
 
     }
 
-import java.awt.Graphics;
-import java.util.ArrayList;
-import java.util.ConcurrentModificationException;
+    import java.awt.Graphics;
+    import java.util.ArrayList;
+    import java.util.ConcurrentModificationException;
 
-import lib.IOEvent;
-import lib.Window;
+    import lib.IOEvent;
+    import lib.Window;
 
-public class Display extends Window {
+    public class Display extends Window {
 	int x = 100, y = x;
 	Graphics g = this.getGraphics();
 	ArrayList<IOEvent> events;
